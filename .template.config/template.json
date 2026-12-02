@@ -1,0 +1,17 @@
+{
+    "$schema": "https://json.schemastore.org/template",
+    "author": "xxxxxx",
+    "classifications": [
+        "Web",
+        "MVC",
+        ".Net11"
+    ],
+    "identity": "mvc.full.11.Template",
+    "name": "ASP.NET Core MVC C# 完整版 .net11.0",
+    "shortName": "mvcfull11",
+    "sourceName": "mvcfull11",
+    "tags": {
+        "language": "[C#]",
+        "type": "project"
+    }
+}

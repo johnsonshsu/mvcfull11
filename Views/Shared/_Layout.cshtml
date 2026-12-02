@@ -1,0 +1,83 @@
+﻿<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - ASP.NET Core MVC 專案範本</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="@Url.Content("~/lib/bootstrap/dist/css/bootstrap.min.css")" />
+    <link rel="stylesheet" href="@Url.Content("~/css/site.css")" asp-append-version="true" />
+    @await RenderSectionAsync("styles", required: false)
+    <script src="@Url.Content("~/lib/jquery/dist/jquery.min.js")"></script>
+    <script src="@Url.Content("~/lib/bootstrap/dist/js/bootstrap.bundle.min.js")"></script>
+    <script src="@Url.Content("~/js/site.js")" asp-append-version="true"></script>
+    @await RenderSectionAsync("scripts", required: false)
+</head>
+
+<body class="d-flex flex-column min-vh-100 bg-light">
+    <header>
+        <nav class="navbar navbar-expand-sm navbar-dark bg-dark shadow-sm border-bottom border-info border-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2 fw-semibold" asp-area="" asp-controller="Home"
+                   asp-action="Index">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="text-info"
+                         viewBox="0 0 16 16" aria-hidden="true">
+                        <path
+                        d="M6.5 0a.5.5 0 0 0 0 1H7v1.07A7.001 7.001 0 0 0 8 16a7 7 0 0 0 5.29-11.584l.013-.012.354-.354.353.354a.5.5 0 1 0 .707-.707l-1.414-1.415a.5.5 0 1 0-.707.707l.354.354-.354.354-.012.012A6.97 6.97 0 0 0 9 2.071V1h.5a.5.5 0 0 0 0-1zm2 5.6V9a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1 0-1h3V5.6a.5.5 0 1 1 1 0" />
+                    </svg>
+                    <span>ASP.NET Core MVC 專案範本</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse"
+                        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="切換導覽列">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
+                    <ul class="navbar-nav flex-grow-1">
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Index", "Home", new { area = "" })">首頁</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="@Url.Action("Privacy", "Home", new { area = "" })">隱私權政策</a>
+                        </li>
+                    </ul>
+                    <span class="navbar-text small d-none d-md-inline">
+                        .NET 10 &middot; Bootstrap 5
+                    </span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main role="main" class="flex-grow-1">
+        @RenderBody()
+    </main>
+
+    <footer class="bg-dark text-secondary py-4 mt-auto">
+        <div class="container">
+            <div class="row gy-3 align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                             class="text-info" viewBox="0 0 16 16" aria-hidden="true">
+                            <path
+                            d="M6.5 0a.5.5 0 0 0 0 1H7v1.07A7.001 7.001 0 0 0 8 16a7 7 0 0 0 5.29-11.584l.013-.012.354-.354.353.354a.5.5 0 1 0 .707-.707l-1.414-1.415a.5.5 0 1 0-.707.707l.354.354-.354.354-.012.012A6.97 6.97 0 0 0 9 2.071V1h.5a.5.5 0 0 0 0-1zm2 5.6V9a.5.5 0 0 1-.5.5H4.5a.5.5 0 0 1 0-1h3V5.6a.5.5 0 1 1 1 0" />
+                        </svg>
+                        <span class="fw-semibold text-white">ASP.NET Core MVC 專案範本</span>
+                    </div>
+                    <small>&copy; 2026 ASP.NET Core MVC 專案範本 - 保留一切權利</small>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <a class="link-light link-underline-opacity-0 link-underline-opacity-75-hover small me-3"
+                       asp-area="" asp-controller="Home" asp-action="Index">首頁</a>
+                    <a class="link-light link-underline-opacity-0 link-underline-opacity-75-hover small" asp-area=""
+                       asp-controller="Home" asp-action="Privacy">隱私權政策</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    @await RenderSectionAsync("footers", required: false)
+</body>
+
+</html>
