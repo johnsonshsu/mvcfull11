@@ -82,8 +82,8 @@ builder.Services.AddSwaggerGen(options =>
 });
 #endregion
 #region WebAPI JWT 設定
-var str_issuer = builder.Configuration.GetSection("JwtSettings").GetValue<string>("Issuer") ?? "mvcfull9";
-var str_audience = builder.Configuration.GetSection("JwtSettings").GetValue<string>("Audience") ?? "mvcfull9";
+var str_issuer = builder.Configuration.GetSection("JwtSettings").GetValue<string>("Issuer") ?? "mvcfull11";
+var str_audience = builder.Configuration.GetSection("JwtSettings").GetValue<string>("Audience") ?? "mvcfull11";
 var str_signing_key = builder.Configuration.GetSection("JwtSettings").GetValue<string>("SignKey") ?? "123730a1-1e99-428b-9f6d-9f3ed4021234";
 builder.Services.AddAuthentication(options =>
 {
@@ -114,7 +114,7 @@ builder.Services.AddSession(options =>
 {
     options.IdleTimeout = TimeSpan.FromMinutes(20); // 設定 Session 過期時間, 單位為分鐘
                                                     //options.Cookie.SecurePolicy = CookieSecurePolicy.Always; // 限制只有在 HTTPS 連線的情況下，才允許使用 Session
-    options.Cookie.Name = "mvcfull10";
+    options.Cookie.Name = "mvcfull11";
     options.Cookie.HttpOnly = true; // 表示此 Cookie 限伺服器讀取設定，document.cookie 無法存取
 });
 builder.Services.AddRazorPages().AddSessionStateTempDataProvider();
